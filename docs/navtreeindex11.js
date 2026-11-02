@@ -1,12 +1,5 @@
 var NAVTREEINDEX11 =
 {
-"d3/d44/classVTranslateMeasurements.html#a6e9eba6c4d8803f9327e6cb72e097338":[1,0,435,28],
-"d3/d44/classVTranslateMeasurements.html#a7a7abe3d93c413085c8e6b0ed0c8065b":[1,0,435,20],
-"d3/d44/classVTranslateMeasurements.html#a7f0c4de047b8e1803991c93ffe7b8d58":[1,0,435,4],
-"d3/d44/classVTranslateMeasurements.html#a8a73133f2ce95c3687d3bbbaf3d0d1e0":[1,0,435,7],
-"d3/d44/classVTranslateMeasurements.html#a9681097a905bf1e1a71c7d8bff091a31":[1,0,435,30],
-"d3/d44/classVTranslateMeasurements.html#a9b0cbe4a1060782a7ef73f824f1c1aa0":[1,0,435,13],
-"d3/d44/classVTranslateMeasurements.html#a9de93c047a10d035fe7fcfd89ad4ed3b":[1,0,435,31],
 "d3/d44/classVTranslateMeasurements.html#aa4388a0e3ed7d035453fc401e86d7b96":[1,0,435,2],
 "d3/d44/classVTranslateMeasurements.html#aadd78503938040ba4d1642a4ca8465ef":[1,0,435,24],
 "d3/d44/classVTranslateMeasurements.html#ac47e7bcdc243572e944b229e98be129a":[1,0,435,0],
@@ -23,7 +16,6 @@ var NAVTREEINDEX11 =
 "d3/d49/visualization_8cpp.html":[2,0,0,1,13,3,2],
 "d3/d49/visualization_8cpp_source.html":[2,0,0,1,13,3,2],
 "d3/d49/vpattern_8cpp.html":[2,0,0,0,0,2,0],
-"d3/d49/vpattern_8cpp.html#a88e46586c7b4f973617a0afb53d5b536":[2,0,0,0,0,2,0,0],
 "d3/d49/vpattern_8cpp_source.html":[2,0,0,0,0,2,0],
 "d3/d4a/vgrainlinedata_8h.html":[2,0,0,1,10,0,5],
 "d3/d4a/vgrainlinedata_8h_source.html":[2,0,0,1,10,0,5],
@@ -249,5 +241,13 @@ var NAVTREEINDEX11 =
 "d3/d85/classVCurvePathItem.html#ae119328eb328c3fa84f254af056cd1d8":[1,0,265,8],
 "d3/d85/classVCurvePathItem.html#af2fcf19d6e933819b51455a4e1c74c4c":[1,0,265,1],
 "d3/d85/classVCurvePathItem.html#afcba17e2cfd14cd064c6b9c47eaaa3cb":[1,0,265,4],
-"d3/d85/classVCurvePathItem.html#afeec664eb1c5b67804738b6fb723ae85":[1,0,265,0]
+"d3/d85/classVCurvePathItem.html#afeec664eb1c5b67804738b6fb723ae85":[1,0,265,0],
+"d3/d86/page__format__combobox_8h.html":[2,0,0,1,14,20],
+"d3/d86/page__format__combobox_8h_source.html":[2,0,0,1,14,20],
+"d3/d8f/add__groupitem_8cpp.html":[2,0,0,1,13,2,3],
+"d3/d8f/add__groupitem_8cpp_source.html":[2,0,0,1,13,2,3],
+"d3/d8f/vshortcutproperty_8h.html":[2,0,0,1,11,0,36],
+"d3/d8f/vshortcutproperty_8h_source.html":[2,0,0,1,11,0,36],
+"d3/d90/vformulaproperty_8cpp.html":[2,0,0,0,0,0,4],
+"d3/d90/vformulaproperty_8cpp_source.html":[2,0,0,0,0,0,4]
 };
